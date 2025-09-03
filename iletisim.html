@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Çalışmaları</title>
+  <link rel="stylesheet" href="assets/css/css01.css">
+  <!-- dahili stil tanımı - internal style -->
+  <style>
+    /* global seçici */
+    p {
+      color: blue;
+    }
+
+    a {
+      color: orange;
+      text-decoration: none;
+    }
+
+    p a {
+      border-bottom: 2px solid hotpink;
+    }
+  </style>
+</head>
+<body>
+  <ul>
+    <li><a href="/">Link 1</a></li>
+    <li><a href="hakkimda.html">Link 2</a></li>
+    <li><a href="iletisim.html">Link 3</a></li>
+  </ul>
+  <!-- Cascading Style Sheets -->
+  <!-- viewport - görüntülenen alan  -->
+  <!-- HTML - Hypertext Markup Language -->
+  <!-- bir elemente stil tanımı yaparken
+    önce özellik ismi
+    ardından iki nokta üst üste :
+    sonra da tanım yapıyoruz ve tanımı tamamladığımızı ; ile belirtiyoruz
+    örn: özellik: tanım; -->
+  <!-- satır içi stil tanımı -- inline style -->
+  <h1 style="color: red; font-style: italic; text-transform: uppercase;">İletişim</h1>
+  <p>Bugün <a href="#">stillendirme çalışmalarına</a> başlıyoruz.</p>
+  <!-- yorum satırı yapmak için ctrl + k + c, yorumu açmak için ctrl + k + u  -->
+  <p>Otomatik değişcek.</p>
+  <a href="https://frontendokulu.com" target="_blank">Frontend Okulu</a>'na gider.
+</body>
+</html>
